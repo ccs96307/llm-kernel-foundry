@@ -22,9 +22,9 @@ Below is a performance comparison between our custom kernel and the native PyTor
 
 | Kernel        | Input Shape                | Precision       | PyTorch (Native) | LKF (Ours)  | Status / Note             |
 | ------------- | -------------------------- | --------------- | ---------------- | ----------- | ------------------------- |
-| **LayerNorm** | `(16, 1024, 768)`          | `torch.float32` | `105.02 us`      | `104.04 us` | ✅ **Comparable** |
-| **LayerNorm** | `(16, 1024, 768)`          | `torch.float16` | `28.60 us`       | `40.45 us`  | ⚠️ **Optimization Needed** |
-| **LayerNorm** | `(4, 4096, 2048)`          | `torch.float16` | `147.38 us`      | `151.48 us` | 🟡 **Near Comparable** |
+| **LayerNorm** | `(16, 1024, 768)`          | `torch.float32` | `104.89 us`      | `103.83 us` | ✅ **Comparable** |
+| **LayerNorm** | `(16, 1024, 768)`          | `torch.float16` | `28.60 us`       | `34.52 us`  | ⚠️ **Optimization Needed** |
+| **LayerNorm** | `(4, 4096, 2048)`          | `torch.float16` | `147.38 us`      | `145.82 us` | ✅ **Comparable** |
 
 ### Analysis
 
